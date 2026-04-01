@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Movie Search App</h1>
+            
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Enter movie name...">
+                <button id="search-btn">Search</button>
+            </div>
+        </header>
+
+        <section id="history-section">
+            <h3>Search History</h3>
+            <div id="search-history"></div>
+        </section>
+
+        <div id="loading" class="hidden">Loading movies...</div>
+
+        <main>
+            <div id="movie-list" class="movie-grid"></div>
+        </main>
+    </div>
+
+    <div id="movie-modal" class="modal">
+    <div class="modal-content">
+        <span id="close-modal" class="close">&times;</span>
+        <div id="modal-body">
+            <img id="modal-poster" src="" alt="Movie Poster">
+            <div class="modal-info"> <h2 id="modal-title"></h2>
+                <p><strong>Year:</strong> <span id="modal-year"></span></p>
+                <p><strong>Genre:</strong> <span id="modal-genre"></span></p>
+                <p><strong>Actors:</strong> <span id="modal-actors"></span></p>
+                <p><strong>Plot:</strong> <span id="modal-plot"></span></p>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
